@@ -29,7 +29,7 @@
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="SharpCompress" Version="0.50.12" />
     <PackageReference Include="Snappier" Version="1.3.3" />
-    <PackageReference Include="Tk.Extensions" Version="0.1.324" />
+    <PackageReference Include="Tk.Extensions" Version="0.2.0" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Discorss.ApiModels\Discorss.ApiModels.fsproj" />
